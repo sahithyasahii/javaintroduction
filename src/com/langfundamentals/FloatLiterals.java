@@ -6,7 +6,7 @@ public class FloatLiterals {
 	float f1=100f;
 	float f2=100.0f;
 	float f3=0123;//octal - .0 will be added
-	float f4=0x123f;//hexadecimal-.0
+	float f4=0x123;//hexadecimal-.0
 	float f10=0x123f;
 	float f5=0123.f;
 	float f6=0b1010;
