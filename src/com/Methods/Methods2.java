@@ -9,6 +9,16 @@ public class Methods2 {
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
 		Methods2 m=new Methods2();
+		//double x=Gst1();
+		
+  /* double gstAmount=priceOfMbl*(GST/100);
+   System.out.println(gstAmount);
+   double discountprice=priceOfMbl*(disPercentage/100);
+   System.out.println(discountprice);
+   double totalprice=priceOfMbl-discountprice;
+   System.out.println(totalprice);
+   double finalprice=totalprice+gstAmount;
+   System.out.println(finalprice);*/
 	}
 	double Gst1(double gstAmount) {
 		//double gstAmount=0.0;
