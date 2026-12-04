@@ -1,15 +1,26 @@
 package com.Methods;
 import java.util.*;
 public class Methods2 {
-  int priceOfMbl=15000;
+  static int priceOfMbl=15000;
  static long bankBalance=50000L;
-  float GST=18.5F;
+  static float GST=18.5F;
  static double disPercentage=12.5;
  
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
 		Methods2 m=new Methods2();
-		//double x=Gst1();
+		double gst=m.Gst1(priceOfMbl,GST);
+		System.out.println(gst);
+		double Discount=m.Discount(priceOfMbl, disPercentage);
+		System.out.println(Discount);
+		double discountprice=0.0;
+		double TotalPrice=m.totalprice(priceOfMbl,Discount);
+		System.out.println(TotalPrice);
+		//double totalprice=0.0;
+		//double gstAmount;
+		double FinalPrice=m.finalPrice(TotalPrice,gst);
+		System.out.println(FinalPrice);
+		
 		
   /* double gstAmount=priceOfMbl*(GST/100);
    System.out.println(gstAmount);
@@ -20,10 +31,22 @@ public class Methods2 {
    double finalprice=totalprice+gstAmount;
    System.out.println(finalprice);*/
 	}
-	double Gst1(double gstAmount) {
+	double Gst1(int priceOfMbl,double GST) {
 		//double gstAmount=0.0;
-	 gstAmount=priceOfMbl*(GST/100);
+	 double gstAmount=priceOfMbl*(GST/100);
 	 return gstAmount;
+	}
+	double Discount(int priceOfMbl,double disPercentage) {
+	 double discountprice=priceOfMbl*(disPercentage/100);
+	 return discountprice;
+	}
+	double totalprice(int priceOfMbl,double discountprice) {
+	   double totalprice=priceOfMbl-discountprice;
+	   return  totalprice;
+}
+	double finalPrice(double totalprice, double gstAmount) {
+	double finalprice=totalprice+gstAmount;
+	return finalprice;
 	}
 }
 

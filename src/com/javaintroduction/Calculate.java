@@ -6,16 +6,16 @@ public class Calculate {
 
 
 	public static void main(String[] args) {
-		int sum = methodcal(a, b);
-		int difference = methodcal1(a, b);
-		int mul = methodcal2(a, b);
-		int division = methodcal3(a, b);
-		int modulus = methodcal4(a, b);
-		 System.out.println("Sum is :" +sum);
-		 System.out.println("Difference is :" + difference);
-		 System.out.println("Multiplication is :" +mul);
-		 System.out.println("Division is :" +division);
-		 System.out.println("Modulus is :" +modulus);
+		int sum1= methodcal(a, b);
+		int difference1 = methodcal1(a, b);
+		int mul1 = methodcal2(a, b);
+		int division1 = methodcal3(a, b);
+		int modulus1 = methodcal4(a, b);
+		 System.out.println("Sum is :" +sum1);
+		 System.out.println("Difference is :" + difference1);
+		 System.out.println("Multiplication is :" +mul1);
+		 System.out.println("Division is :" +division1);
+		 System.out.println("Modulus is :" +modulus1);
 	}
 
 	static int methodcal(int a, int b) {
