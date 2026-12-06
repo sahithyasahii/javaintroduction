@@ -1,7 +1,7 @@
 package com.Methods;
 
 public class MethodsNoReturnParameters {
-//2)NO return type+parameters
+//2)NO return type+with parameters
 	public static void main(String[] args) {
 		MethodsNoReturnParameters m=new MethodsNoReturnParameters ();
 		//call by values
