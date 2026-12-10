@@ -15,8 +15,8 @@ public class ConstructorEmp {
 		this.Salary=Salary;
 	}
 	ConstructorEmp(){
-		this.EmployeeName=EmployeeName;
-		this.Salary=Salary;
+		this.EmployeeName="";
+		this.Salary=0.0;
 	}
 	public static void main(String[] args) {
 
@@ -24,7 +24,7 @@ public class ConstructorEmp {
 		e.empinfo();
 		ConstructorEmp e1=new ConstructorEmp("Harshitha",100000.00);
 		e1.empinfo();
-		ConstructorEmp e2=new ConstructorEmp("Rani",100000.00);
+		ConstructorEmp e2=new ConstructorEmp("Rani");
 		e2.empinfo();
 		
 	}

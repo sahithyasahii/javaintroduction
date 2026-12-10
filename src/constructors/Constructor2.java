@@ -38,8 +38,6 @@ public class Constructor2 {
 		      System.out.println(name);
 		      System.out.println("__________________________");
 	}
-	
-	
 	}
 
 
