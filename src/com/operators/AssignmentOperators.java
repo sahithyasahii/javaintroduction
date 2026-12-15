@@ -11,7 +11,7 @@ public class AssignmentOperators {
 		a-=3.5;
 		a*=2;
 		a/=2;
-	System.out.println("Value of a :"+a);
+	System.out.println("Value of a : "+a);
 
 	}
 
