@@ -26,6 +26,8 @@ public class Dog extends Animal {
 	
 	void display() {
 		System.out.println("constructor");
+		System.out.println("Age is:"+age);
+		System.out.println("Breed is :"+breed);
 		System.out.println("Age is:"+super.age);
 		System.out.println("Breed is :"+super.breed);
 		System.out.println("Age is:"+this.age);
