@@ -1,7 +1,7 @@
 package com.operators;
 
-public class CondidtionalOperators {
-//conditional operators:&&,||,!
+public class LogicalOperators {
+//Logical operators:&&,||,!
 	//will print boolean -true or false
 	public static void main(String[] args) {
       int a=10;
@@ -17,6 +17,7 @@ public class CondidtionalOperators {
       System.out.println(false ||false);//false
       System.out.println("___________");
       System.out.println(!true);
+      
       
       
       
